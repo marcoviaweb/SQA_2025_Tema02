@@ -1,0 +1,12 @@
+{
+  "name": "ecommerce-example",
+  "version": "1.0.0",
+  "description": "Ejemplo sencillo de pruebas unitarias para una funcionalidad de ecommerce (carrito)",
+  "main": "src/cart.js",
+  "scripts": {
+    "test": "jest --colors"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "02_pruebas_integracion",
+  "version": "1.0.0",
+  "description": "Ejemplo mínimo para demostrar pruebas de integración (Express + estado in-memory)",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.6.1",
+    "supertest": "^6.3.3"
+  }
+}
